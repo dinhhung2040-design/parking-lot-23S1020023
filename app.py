@@ -22,8 +22,9 @@ def gui_xe(bien_so, loai, gio_vao):
 
 
 def xem_bai_xe():
+    # In danh sach xe trong bai va tra ve so cho trong con lai
     for xe in bai_xe:
-        print(f"Biển số: {xe['bien_so']} | Loại: {xe['loai']} | Giờ vào: {xe['gio_vao']}")
+        print(f"Biển số: {xe['bien_so']} | Loại: {xe['loai']} | Giờ vào: {xe['gio_vao']}")h
     return SUC_CHUA - len(bai_xe)
 
 
@@ -43,4 +44,3 @@ def lay_xe(bien_so, gio_ra):
 
 if __name__ == "__main__":
     print("Quản lý nhà gửi xe")
-
