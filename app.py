@@ -24,11 +24,12 @@ def gui_xe(bien_so, loai, gio_vao):
 def xem_bai_xe():
     # In danh sach xe trong bai va tra ve so cho trong con lai
     for xe in bai_xe:
-        print(f"Biển số: {xe['bien_so']} | Loại: {xe['loai']} | Giờ vào: {xe['gio_vao']}")h
+        print(f"Biển số: {xe['bien_so']} | Loại: {xe['loai']} | Giờ vào: {xe['gio_vao']}h")
     return SUC_CHUA - len(bai_xe)
 
 
 def lay_xe(bien_so, gio_ra):
+    # Tìm xe theo biển số, kiểm tra giờ ra hợp lệ, tính phí gửi xe và xóa khỏi bãi
     for i, xe in enumerate(bai_xe):
         if xe["bien_so"] == bien_so:
             if gio_ra < xe["gio_vao"]:
