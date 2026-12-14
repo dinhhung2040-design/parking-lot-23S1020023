@@ -37,7 +37,7 @@ def lay_xe(bien_so, gio_ra):
             phi = GIA_CO_BAN[xe["loai"]]
             if so_gio > 2:
                 phi += (so_gio - 2) * PHI_MOI_GIO
-            bai_xe.pop(i)
+            bai_xe.pop(i) kinh phi
             return phi
     return -1
 
