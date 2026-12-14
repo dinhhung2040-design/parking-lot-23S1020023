@@ -8,6 +8,7 @@ bai_xe = []
 def gui_xe(bien_so, loai, gio_vao):
     pass
 
+
 def xem_bai_xe():
     pass
 
