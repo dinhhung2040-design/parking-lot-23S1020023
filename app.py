@@ -36,7 +36,7 @@ def lay_xe(bien_so, gio_ra):
             phi = GIA_CO_BAN[xe["loai"]]
             if so_gio > 2:
                 phi += (so_gio - 2) * PHI_MOI_GIO
-            bai_xe.pop(1)
+            bai_xe.pop(i)
             return phi
     return -1
 
@@ -44,4 +44,3 @@ def lay_xe(bien_so, gio_ra):
 if __name__ == "__main__":
     print("Quản lý nhà gửi xe")
 
-    print("Quản lý nhà gửi xe")
